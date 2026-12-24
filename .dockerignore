@@ -9,3 +9,5 @@ data
 .git
 .sf
 *.log
+**/.env.*
+.env.*

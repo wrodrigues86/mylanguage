@@ -5,3 +5,8 @@ build/full-project/
 backend/data/
 backend/.env
 *.log
+.env
+.env.*
+!.env.example
+backend/.env.*
+!backend/.env.example
